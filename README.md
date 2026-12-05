@@ -15,7 +15,7 @@
 
 <!-- 🟢 Open to work -->
 <a href="mailto:iftikharsanusiafkar@gmail.com?subject=Internship%20for%20Iftikhar%20Sanusi">
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/assets/open-to-work.svg" width="100%" alt="Open to work: cybersecurity internships in Malaysia. Web application security, digital forensics, network security, full-stack development."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/open-to-work.svg" width="100%" alt="Open to work: cybersecurity internships in Malaysia. Web application security, digital forensics, network security, full-stack development."/>
 </a>
 
 <!-- ⌨️ Typing text -->
