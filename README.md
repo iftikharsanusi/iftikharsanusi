@@ -32,7 +32,7 @@
 <img src="https://img.shields.io/badge/JPA-Scholar-0B7285?style=for-the-badge" alt="JPA scholar"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""/> Why hire me</h2>
 
@@ -62,7 +62,7 @@
 <a href="mailto:iftikharsanusiafkar@gmail.com?subject=Internship%20for%20Iftikhar%20Sanusi"><b>📫 iftikharsanusiafkar@gmail.com</b></a> · resume on request
 </p>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="34" alt=""/> Highlights</h2>
 
@@ -73,7 +73,7 @@
 | 📜 | **CCEP track** (Certified Cybersecurity Educator Professional) | Training with Red Team Leaders |
 | 🇲🇾 | **JPA Scholar** | Selected for the Malaysian Government's JPA scholarship |
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 <table align="center" width="100%">
 <tr>
@@ -93,7 +93,7 @@ I'm a cybersecurity and computer forensics student who likes finding the small m
 </td>
 <td width="45%" align="center">
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/radar.svg" width="100%" alt="Animated radar sweep around a shield: scanning HTTP security headers"/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/radar.svg" width="100%" alt="Animated radar sweep around a shield: scanning HTTP security headers"/>
 
 </td>
 </tr>
@@ -101,9 +101,9 @@ I'm a cybersecurity and computer forensics student who likes finding the small m
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="34" alt=""/> How WSHA works</h2>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/architecture.svg" width="100%" alt="WSHA flow: a target URL goes into the Laravel app, which fetches headers, analyzes and grades them using a MySQL data layer, then exports PDF and Excel reports. Built with PHP, Laravel, Tailwind CSS, MySQL and Guzzle HTTP."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/architecture.svg" width="100%" alt="WSHA flow: a target URL goes into the Laravel app, which fetches headers, analyzes and grades them using a MySQL data layer, then exports PDF and Excel reports. Built with PHP, Laravel, Tailwind CSS, MySQL and Guzzle HTTP."/>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center">🚀 Featured project</h2>
 
@@ -111,7 +111,7 @@ I'm a cybersecurity and computer forensics student who likes finding the small m
 |:--|:--|:--|:--|
 | **Web Security Header Analyzer (WSHA)**<!-- link it once the repo is public: [WSHA](https://github.com/iftikharsanusi/REPO_NAME) --> | Scans a site's HTTP security headers, assigns security grades and exports automated PDF and Excel reports. | `Laravel` `Tailwind CSS` `MySQL` | 🏆 Best Industrial Project Award, iReX 20 |
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="34" alt=""/> Toolbelt</h2>
@@ -132,7 +132,7 @@ I'm a cybersecurity and computer forensics student who likes finding the small m
 <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 <table align="center" width="100%">
 <tr>
@@ -150,7 +150,7 @@ _Updates automatically every day from my public repos._
 
 <h3>🖥️ iftikhar@kali</h3>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/neofetch.svg" width="100%" alt="iftikhar@kali: Kali Linux; web security, forensics, network; PHP, Laravel, Java, JavaScript; Burp Suite, Packet Tracer; Malaysia; open to internships."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/neofetch.svg" width="100%" alt="iftikhar@kali: Kali Linux; web security, forensics, network; PHP, Laravel, Java, JavaScript; Burp Suite, Packet Tracer; Malaysia; open to internships."/>
 
 </td>
 </tr>
@@ -161,7 +161,7 @@ _Updates automatically every day from my public repos._
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=iftikharsanusi&hide_border=true&background=00000000&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=30363D">
 <br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/output/github-snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/output/github-snake.svg" width="100%">
 </picture>
 </div>
