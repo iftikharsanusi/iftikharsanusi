@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Animated radar and shield">
+  <defs><radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3fb950" stop-opacity="0.18"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="200" cy="130" r="125" fill="url(#halo)"/>
+  <circle cx="200" cy="130" r="100" fill="none" stroke="#3fb950" stroke-opacity="0.28"/><circle cx="200" cy="130" r="67" fill="none" stroke="#3fb950" stroke-opacity="0.28"/><circle cx="200" cy="130" r="34" fill="none" stroke="#3fb950" stroke-opacity="0.28"/>
+  <line x1="100" y1="130" x2="300" y2="130" stroke="#3fb950" stroke-opacity="0.2"/><line x1="200" y1="30" x2="200" y2="230" stroke="#3fb950" stroke-opacity="0.2"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0 200 130" to="360 200 130" dur="4s" repeatCount="indefinite"/>
+    <path d="M200 130 L300 130 A100 100 0 0 0 270.7 59.3 Z" fill="#3fb950" fill-opacity="0.2"/><line x1="200" y1="130" x2="300" y2="130" stroke="#56d364" stroke-width="1.8"/></g>
+  <circle cx="262" cy="84" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="150" cy="76" r="4" fill="#58a6ff" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="272" cy="168" r="4" fill="#39c5cf" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="132" cy="178" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="3.6s" begin="3.0s" repeatCount="indefinite"/></circle>
+  <circle cx="200" cy="130" r="38" fill="#0d1117" stroke="#3fb950" stroke-opacity="0.5"/>
+  <path d="M200 106 L222 115 V133 C222 148 212 156 200 161 C188 156 178 148 178 133 V115 Z" fill="#0c2414" stroke="#3fb950" stroke-width="2"/>
+  <path d="M190 132 L197 140 L211 122" fill="none" stroke="#56d364" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="65" y="252" width="270" height="30" rx="15" fill="#161b22" stroke="#30363d"/>
+  <circle cx="87" cy="267" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="101" y="271.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c9d1d9">scanning HTTP security headers</text>
+</svg>
