@@ -15,7 +15,7 @@
 
 <!-- 🟢 Open to work -->
 <a href="mailto:iftikharsanusiafkar@gmail.com?subject=Internship%20for%20Iftikhar%20Sanusi">
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/open-to-work.svg" width="100%" alt="Open to work: cybersecurity internships in Malaysia. Web application security, digital forensics, network security, full-stack development."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/assets/open-to-work.svg" width="100%" alt="Open to work: cybersecurity internships in Malaysia. Web application security, digital forensics, network security, full-stack development."/>
 </a>
 
 <!-- ⌨️ Typing text -->
@@ -32,7 +32,7 @@
 <img src="https://img.shields.io/badge/JPA-Scholar-0B7285?style=for-the-badge" alt="JPA scholar"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
 
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" width="34" alt=""/> Why hire me</h2>
 
