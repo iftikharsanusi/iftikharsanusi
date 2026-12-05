@@ -1,6 +1,6 @@
 <!-- 🌊 Header -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/hero.svg" width="100%" alt="Iftikhar Sanusi. Cybersecurity and Computer Forensics student, full-stack security developer and CTF player."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/hero.svg" width="100%" alt="Iftikhar Sanusi. Cybersecurity and Computer Forensics student, full-stack security developer and CTF player."/>
 </div>
 
 
@@ -14,19 +14,19 @@
 <img src="https://img.shields.io/badge/JPA-Scholar-0B7285?style=for-the-badge" alt="JPA scholar"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
 
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
 
 
 <h2 align="center"> Recent Project: Web Security Header Analyzer</h2>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/architecture.svg" width="100%" alt="WSHA flow: a target URL goes into the Laravel app, which fetches headers, analyzes and grades them using a MySQL data layer, then exports PDF and Excel reports. Built with PHP, Laravel, Tailwind CSS, MySQL and Guzzle HTTP."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/architecture.svg" width="100%" alt="WSHA flow: a target URL goes into the Laravel app, which fetches headers, analyzes and grades them using a MySQL data layer, then exports PDF and Excel reports. Built with PHP, Laravel, Tailwind CSS, MySQL and Guzzle HTTP."/>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
 
 <h2 align="center"> Featured project</h2>
 
@@ -34,7 +34,7 @@
 |:--|:--|:--|:--|
 | **Web Security Header Analyzer (WSHA)**<!-- link it once the repo is public: [WSHA](https://github.com/iftikharsanusi/REPO_NAME) --> | Scans a site's HTTP security headers, assigns security grades and exports automated PDF and Excel reports. | `Laravel` `Tailwind CSS` `MySQL` | 🏆 Best Industrial Project Award, iReX 20 |
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
 
 
 <table align="center" width="100%">
