@@ -10,7 +10,7 @@
 
 <!-- 🌊 Header -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/iftikharsanusi1/assets/hero.svg" width="100%" alt="Iftikhar Sanusi. Cybersecurity and Computer Forensics student, full-stack security developer and CTF player."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/hero.svg" width="100%" alt="Iftikhar Sanusi. Cybersecurity and Computer Forensics student, full-stack security developer and CTF player."/>
 </div>
 
 <!-- 🟢 Open to work -->
