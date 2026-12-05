@@ -32,7 +32,7 @@
 <img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/divider.svg" width="100%" alt=""/>
 
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="34" alt=""/> How WSHA works</h2>
+<h2 align="center"> Recent Project: Web Security Header Analyzer</h2>
 
 <img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/architecture.svg" width="100%" alt="WSHA flow: a target URL goes into the Laravel app, which fetches headers, analyzes and grades them using a MySQL data layer, then exports PDF and Excel reports. Built with PHP, Laravel, Tailwind CSS, MySQL and Guzzle HTTP."/>
 
@@ -69,25 +69,13 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="50%" valign="top">
 
-<h3>🕒 Recently pushed</h3>
-<!-- recent_pushes starts -->
-
-_Updates automatically every day from my public repos._
-
-<!-- recent_pushes ends -->
-
-</td>
 <td width="50%" valign="top">
 
 <h3>🖥️ iftikhar@kali</h3>
 
 <img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi1/main/assets/neofetch.svg" width="100%" alt="iftikhar@kali: Kali Linux; web security, forensics, network; PHP, Laravel, Java, JavaScript; Burp Suite, Packet Tracer; Malaysia; open to internships."/>
 
-</td>
-</tr>
-</table>
 
 <div align="center">
 <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="34" alt=""/> GitHub activity</h2>
