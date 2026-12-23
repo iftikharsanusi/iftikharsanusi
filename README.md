@@ -14,9 +14,9 @@
 <img src="https://img.shields.io/badge/JPA-Scholar-0B7285?style=for-the-badge" alt="JPA scholar"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
+<!-- <img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/>
+<img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/achievements.svg" width="100%" alt="Best Industrial Project Award at iReX 20 for WSHA. CTF competitor in LIGA CTF and Hack The Box. JPA scholar on the CCEP track."/> -->
 
 
 <img src="https://raw.githubusercontent.com/iftikharsanusi/iftikharsanusi/main/assets/divider.svg" width="100%" alt=""/>
